@@ -3,7 +3,7 @@
 #   docker build --build-arg VERSION=0.38.0 -t taskflow-api:0.38.0 .
 
 # ---- stage 1: build ----
-FROM golang:1.27.4 AS build
+FROM golang:1.27.5 AS build
 WORKDIR /src
 # tải module thành một layer riêng (Bài 53): go.mod, go.sum không đổi thì layer này lấy từ cache,
 # kể cả cache của GitHub Actions (cache mount bên dưới không được lưu vào cache của CI)
